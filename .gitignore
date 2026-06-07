@@ -1,0 +1,12 @@
+# Build output
+*.exe
+*.o
+*.obj
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+
+# Git
+.git/
